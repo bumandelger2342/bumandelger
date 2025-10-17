@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onkeypress="carFunction(event)">
+    <style>
+      body {
+        margin: 0 auto;
+      }
+      .zamBack {
+        width: 100%;
+        height: 500px;
+        background-image: url("zam1.png");
+      }
+      img {
+        width: 200px;
+        position: absolute;
+      }
+      #car1 {
+        left: 0px;
+        top: 50px;
+      }
+      #car2 {
+        left: 0px;
+        top: 350px;
+      }
+    </style>
+    <div class="zamBack">
+      <img src="car-top-view-urban-civilian-vehicle-automobile-car-auto-transport-png.webp" id="car1">
+      <img src="car3.png" id="car2">
+    </div>
+    <script>
+      let car1 = document.getElementById("car1");
+      let car2 = document.getElementById("car2");
+      let cgo1 = 0;
+      let cgo2 = 0;
+      function carFunction(event) {
+        //1350
+        let key = event.key;
+        if (key == "r") {
+          cgo1 += 50;
+          car1.style.left = cgo1 + "px";
+        } else if (key == "y") {
+          cgo2 += 50;
+          car2.style.left = cgo2 + "px";
+        }
+        if (cgo1 > 1350) {
+          win();
+          alert("Цэнхэр машин хожлоо");
+        } else if (cgo2 > 1350) {
+          win();
+          alert("Ягаан машин хожлоо");
+        }
+        function win() {
+          cgo1 = 0;
+          cgo2 = 0;
+          car1.style.left = "0px";
+          car2.style.left = "0px";
+        }
+      }
+    </script>
+  
+
+</body>
+        }
+    </style>
+</body>
+</html>
